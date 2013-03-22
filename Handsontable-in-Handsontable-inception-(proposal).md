@@ -1,5 +1,3 @@
-As they say, one of the hardest things about programming is naming. Do you have ideas for better directive/attribute names? (same question applies to the [general syntax](https://github.com/warpech/angular-ui-handsontable/wiki/Syntax-example))
-
 ```xml
 <ui-handsontable datarows="car in cars">
   <datacolumn value="car.name" title="'Car brand'"></datacolumn>
@@ -12,3 +10,9 @@ As they say, one of the hardest things about programming is naming. Do you have 
   </datacolumn>
 </ui-handsontable>
 ```
+
+Notes:
+
+1. As they say, one of the hardest things about programming is naming. Do you have ideas for better directive/attribute names? (same question applies to the [general syntax](https://github.com/warpech/angular-ui-handsontable/wiki/Syntax-example))
+
+2. Proposed usage of `displayvalue` looks very powerful to me, but unfortunately requires eval which is doomed to be slow. Any better ideas?
