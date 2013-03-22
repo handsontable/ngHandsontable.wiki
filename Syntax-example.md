@@ -1,5 +1,3 @@
-## Syntax example
-
 ```html
 <ui-handsontable minSpareRows="1" stretchH="'last'" manualColumnMove="true" manualColumnResize="true" columnSorting="true" selectedIndex="MySelectedIndex" rowheaders="true" HeIgHT="myHeight" datarows="item in items">
   <datacolumn width="50" value="item.id" title="'ID'"></datacolumn>
