@@ -19,7 +19,6 @@ Notes:
 2. Proposed usage of `displayvalue` looks very powerful to me, but unfortunately requires eval which is doomed to be slow. Any better ideas?
 
 3. `type="'handsontable'"` implies that there will be `<ui-handsontable></ui-handsontable>` inside, so as a syntax sugar maybe I can make this tag optional? The above syntax could be expressed as: 
-
 ```xml
 <datacolumn type="'handsontable'" value="car.ownerId" title="'Owner'" 
           displayvalue="people[car.ownerId].firstName + ' ' +  people[car.ownerId].lastName"
@@ -28,5 +27,4 @@ Notes:
   <datacolumn value="person.lastName" title="'Last name'"></datacolumn>
 </datacolumn>
 ```
-
-But maybe I am asking for trouble here because this implies that the inner-Handsontable would inherit all attributes of the parent `datacolumn` as its settings.
+But maybe I am asking for trouble here? Because this implies that the inner-Handsontable would inherit all attributes of the parent `datacolumn` as its settings. I would prefer to avoid potential name collisions.
