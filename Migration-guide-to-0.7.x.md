@@ -14,7 +14,7 @@
     <hot-column data="isActive" title="'Is active'" type="'checkbox'" width="65" checked-template="'Yes'" unchecked-template="'No'"></hot-column>
   </hot-table>
   ```
-- Handsontable hooks (callbacks) for now are available with `on-` prefix.
+- For now Handsontable hooks (callbacks) are available with `on-` prefix.
 
   ```html
   <!-- Before: -->
