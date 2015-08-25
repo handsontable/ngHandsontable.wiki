@@ -1,16 +1,20 @@
 ```html
-<ui-handsontable minSpareRows="1" stretchH="'last'" manualColumnMove="true" manualColumnResize="true" columnSorting="true" selectedIndex="MySelectedIndex" rowheaders="true" HeIgHT="myHeight" datarows="item in items">
-  <datacolumn width="50" value="item.id" title="'ID'"></datacolumn>
-  <datacolumn width="100" type="grayedOut" value="item.name.first" title="'First Name'" readOnly></datacolumn>
-  <datacolumn width="100" type="grayedOut" value="item.name.last" title="'Last Name'" readOnly></datacolumn>
-  <datacolumn width="120" value="item.address" title="'Address'"></datacolumn>
-  <datacolumn width="120" value="item.Product.Description" title="'Favorite food'" type="'autocomplete'">
-    <optionlist datarows="option in item.Product.Options" clickrow="item.Product.Description = option.Description">
-      <img ng-src="{{option.Image}}" style="width: 16px; height: 16px; border-width: 0"> {{option.Description}}
-    </optionlist>
-  </datacolumn>
-  <datacolumn type="'numeric'" width="50" value="item.price" format="'$ 0,0.00'" title="'Price'"></datacolumn>
-  <datacolumn width="65" type="'checkbox'" value="item.isActive" title="'Is active'" checkedTemplate="'Yes'"
-              uncheckedTemplate="'No'"></datacolumn>
-</ui-handsontable>
+<hot-table
+    settings="ctrl.settings"
+    row-headers="ctrl.rowHeaders"
+    min-spare-rows="ctrl.minSpareRows"
+    datarows="ctrl.db.items"
+    height="300"
+    width="700">
+      <hot-column data="id" title="'ID'"></hot-column>
+      <hot-column data="name.first" title="'First Name'" type="'text'" read-only></hot-column>
+      <hot-column data="name.last" title="'Last Name'" read-only></hot-column>
+      <hot-column data="address" title="'Address'" width="150"></hot-column>
+      <hot-column data="product.description" title="'Favorite food'" type="'autocomplete'">
+        <hot-autocomplete datarows="description in product.options"></hot-autocomplete>
+      </hot-column>
+      <hot-column data="price" title="'Price'" type="'numeric'" width="80" format="'$ 0,0.00'"></hot-column>
+      <hot-column data="isActive" title="'Is active'" type="'checkbox'" checked-template="'Yes'"
+                  unchecked-template="'No'"></hot-column>
+  </hot-table>
 ```
